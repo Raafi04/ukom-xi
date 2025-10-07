@@ -1,0 +1,13 @@
+# Laravel
+/vendor
+/.env
+/storage/*.key
+
+# Node.js / Next.js
+/frontend/node_modules
+/frontend/.next
+/frontend/.env
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
